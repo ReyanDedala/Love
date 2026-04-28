@@ -40,9 +40,111 @@
         </div>
 
         <div class="mt-4 hidden" id="replayBtn">
-            <button class="btn btn-pink btn-lg rounded-pill px-4" onclick="resetEnvelope()">Read Again</button>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mb-2" onclick="resetEnvelope()">Read Again</button>
+            <br>
+            <button class="btn btn-pink btn-lg rounded-pill px-4" onclick="showGameMenu()">Play a Game 💕</button>
         </div>
 
+    </div>
+
+    <!-- Game Menu Overlay -->
+    <div id="gameMenu" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Choose a Game</h2>
+            <div class="game-grid">
+                <div class="game-card" onclick="startGame('scratch')">
+                    <div class="game-icon">🎫</div>
+                    <h4>Scratch Card</h4>
+                    <p>Reveal a hidden surprise</p>
+                </div>
+                <div class="game-card" onclick="startGame('hearts')">
+                    <div class="game-icon">💝</div>
+                    <h4>Heart Catcher</h4>
+                    <p>Catch falling hearts</p>
+                </div>
+                <div class="game-card" onclick="startGame('memory')">
+                    <div class="game-icon">🃏</div>
+                    <h4>Memory Match</h4>
+                    <p>Match the love pairs</p>
+                </div>
+                <div class="game-card" onclick="startGame('quiz')">
+                    <div class="game-icon">❓</div>
+                    <h4>Love Quiz</h4>
+                    <p>Test your knowledge</p>
+                </div>
+                <div class="game-card" onclick="startGame('findhearts')">
+                    <div class="game-icon">🔍</div>
+                    <h4>Find Hearts</h4>
+                    <p>Find hidden hearts</p>
+                </div>
+            </div>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGameMenu()">Back to Letter</button>
+        </div>
+    </div>
+
+    <!-- Scratch Card Game -->
+    <div id="scratchGame" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Scratch to Reveal! ✨</h2>
+            <div class="scratch-container">
+                <canvas id="scratchCanvas" width="300" height="150"></canvas>
+                <div class="scratch-prize">🎬 Movie Night + Dinner Date! 🍽️</div>
+            </div>
+            <p class="game-instruction">Scratch the silver card with your mouse/finger!</p>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGame()">Back to Games</button>
+        </div>
+    </div>
+
+    <!-- Heart Catcher Game -->
+    <div id="heartCatcherGame" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Catch the Hearts! 💕</h2>
+            <div id="heartGameArea" class="heart-game-area">
+                <div id="basket">🧺</div>
+                <div id="scoreBoard">Score: <span id="heartScore">0</span>/15</div>
+                <div id="heartGameMessage" class="game-message hidden">Amazing! You caught them all! 🎉</div>
+            </div>
+            <p class="game-instruction">Move mouse/touch to catch falling hearts!</p>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGame()">Back to Games</button>
+        </div>
+    </div>
+
+    <!-- Memory Match Game -->
+    <div id="memoryGame" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Love Memory Match 💑</h2>
+            <div id="memoryGrid" class="memory-grid"></div>
+            <div id="memoryMessage" class="game-message hidden">Perfect Match! You're soulmates! 💘</div>
+            <p class="game-instruction">Flip cards to find matching pairs!</p>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGame()">Back to Games</button>
+        </div>
+    </div>
+
+    <!-- Quiz Game -->
+    <div id="quizGame" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Our Love Quiz 💖</h2>
+            <div id="quizContainer">
+                <div id="quizQuestion" class="quiz-question"></div>
+                <div id="quizOptions" class="quiz-options"></div>
+                <div id="quizScore">Score: <span id="quizScoreValue">0</span>/5</div>
+            </div>
+            <div id="quizMessage" class="game-message hidden">You know me so well! I love you! 🥰</div>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGame()">Back to Games</button>
+        </div>
+    </div>
+
+    <!-- Find Hearts Game -->
+    <div id="findHeartsGame" class="game-overlay hidden">
+        <div class="game-container">
+            <h2 class="game-title">Find the Hidden Hearts! 🔍</h2>
+            <div id="findHeartsArea" class="find-hearts-area">
+                <div class="find-hearts-bg">💌 Love is everywhere... can you find all 10 hearts? 💌</div>
+                <div id="heartsFound">Found: <span id="heartsFoundCount">0</span>/10</div>
+                <div id="findHeartsMessage" class="game-message hidden">You found them all! My heart is yours! 💝</div>
+            </div>
+            <button class="btn btn-pink btn-lg rounded-pill px-4 mt-3" onclick="closeGame()">Back to Games</button>
+        </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
