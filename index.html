@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container-fluid vh-100 d-flex flex-column justify-content-center align-items-center bg-pink-gradient">
+        
+        <div class="text-center mb-4">
+            <h1 class="title-text">You Have a Message</h1>
+            <p class="subtitle-text">Click the envelope to open it</p>
+        </div>
+
+        <div class="envelope-wrapper" id="envelopeWrapper">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-pocket"></div>
+                <div class="envelope-letter" id="envelopeLetter">
+                    <div class="letter-content">
+                        <div class="letter-header">
+                            <span class="heart">&#10084;</span>
+                        </div>
+                        <p class="letter-salutation">My Dearest Mhie,</p>
+                        <p class="letter-body">
+                            Happy 10th Monthsarry Mhie, we are nearing to our anniversary na. I'm excited to soonly be celebrating it with you. We may not have date this month, but bawi tayo sa may, love. Sulitin natin next date natin 🥰🥰😘🥰😘😘🥰😘.
+                        </p>
+                        <p class="letter-body">
+                            I love you so much. Thank you for being with me throughout my hectic days and quite stressful day. Thank you for motivating me to strive for excellence. Thank you for lifting my mood when I'm super stress sa thesis ko. I love you so much, mhie, ang aking MHIEnudo at mundo ko.
+                        </p>
+                        <p class="letter-closing">Forever Yours,</p>
+                        <p class="letter-signature">Your Love</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 hidden" id="replayBtn">
+            <button class="btn btn-pink btn-lg rounded-pill px-4" onclick="resetEnvelope()">Read Again</button>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
